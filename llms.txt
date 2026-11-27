@@ -1,0 +1,18 @@
+# Zetos
+
+> Zetos is a virtual personal trainer for iPhone, iPad and Apple Watch: guided exercises demonstrated from three angles (front, side, top), sets and rest timers, load logging and heart-rate monitoring on the Apple Watch. It is in testing on TestFlight. The developer stores none of your data; everything stays on your device. The app is in Portuguese (Brazil) for now.
+
+Requirements: iOS or iPadOS 17 or later; Apple Watch with watchOS 10 or later for heart-rate monitoring.
+Status: testing on TestFlight, no release date. To join the beta or be notified at launch, email contato@amaral.pro.
+Content: exercise content is a draft under review by a fitness professional; the app does not replace a professional.
+
+## Pages
+- [Home (English)](https://zetos.werker.com.br/): features, FAQ, how to join the beta
+- [Home (Português)](https://zetos.werker.com.br/pt/): recursos, perguntas frequentes, como entrar no beta
+- [Privacy policy](https://zetos.werker.com.br/privacy.html): the developer stores no user data
+- [Política de privacidade](https://zetos.werker.com.br/pt/privacy.html)
+- [About](https://zetos.werker.com.br/about.html)
+- [Sobre](https://zetos.werker.com.br/pt/about.html)
+
+## Contact
+- contato@amaral.pro

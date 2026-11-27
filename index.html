@@ -9,21 +9,29 @@
 <link rel="alternate" hreflang="en" href="https://zetos.werker.com.br/">
 <link rel="alternate" hreflang="pt-BR" href="https://zetos.werker.com.br/pt/">
 <link rel="alternate" hreflang="x-default" href="https://zetos.werker.com.br/">
-<link rel="icon" href="icon.png">
+<link rel="icon" href="icon-64.png">
+<link rel="apple-touch-icon" href="icon.png">
 <meta property="og:url" content="https://zetos.werker.com.br/">
-<meta property="og:image" content="https://zetos.werker.com.br/icon.png">
+<meta property="og:image" content="https://zetos.werker.com.br/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zetos exercise demonstration in three angles">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Zetos – A virtual personal trainer for iPhone and Apple Watch">
 <meta property="og:description" content="Guided workouts with looping demonstrations, rest timers and Apple Watch monitoring.">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Zetos","applicationCategory":"HealthApplication","operatingSystem":"iOS, iPadOS, watchOS","description":"Zetos is a virtual personal trainer for iPhone, iPad and Apple Watch: guided exercises with looping demonstrations, rest timers, load tracking and heart-rate monitoring on your wrist.","inLanguage":"pt-BR","author":{"@type":"Person","name":"Gilberto Amaral"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Zetos","url":"https://zetos.werker.com.br/","image":"https://zetos.werker.com.br/assets/share.png","applicationCategory":"HealthApplication","operatingSystem":"iOS 17, iPadOS 17, watchOS 10","description":"Zetos is a virtual personal trainer for iPhone, iPad and Apple Watch: guided exercises with looping demonstrations, rest timers, load tracking and heart-rate monitoring on your wrist.","inLanguage":"pt-BR","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL","availability":"https://schema.org/PreOrder"},"author":{"@type":"Person","name":"Gilberto Amaral"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Which devices and versions does Zetos support?","acceptedAnswer":{"@type":"Answer","text":"Zetos runs on iPhone and iPad with iOS or iPadOS 17 or later. Heart-rate monitoring uses an Apple Watch with watchOS 10 or later."}},{"@type":"Question","name":"What language is the app in?","acceptedAnswer":{"@type":"Answer","text":"The app is in Portuguese (Brazil) for now. This website is available in English and Portuguese."}},{"@type":"Question","name":"Is Zetos free?","acceptedAnswer":{"@type":"Answer","text":"It is free to try during testing on TestFlight. The current plan is a free base library plus optional one-time-purchase modules; nothing is final yet."}},{"@type":"Question","name":"When will it be released?","acceptedAnswer":{"@type":"Answer","text":"There is no release date yet. Zetos is in testing on TestFlight. Use the \"Notify me at launch\" button and you will get a single email when it is available."}},{"@type":"Question","name":"How do I join the beta?","acceptedAnswer":{"@type":"Answer","text":"Send an email to contato@amaral.pro with the email of your Apple ID, using the \"Request beta access\" button. You will receive a TestFlight invitation."}},{"@type":"Question","name":"Does Zetos collect my data?","acceptedAnswer":{"@type":"Answer","text":"No. The developer stores none of your information: no account, no data server, no ads and no tracking. Your profile, history and recordings stay on your device."}},{"@type":"Question","name":"Does it replace a personal trainer or a doctor?","acceptedAnswer":{"@type":"Answer","text":"No. The exercise content is still being reviewed by a fitness professional, and the app does not replace one. Talk to a professional before starting a new programme."}}]}
 </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="topbar"><div class="in">
-  <a class="brand" href="./"><img src="icon.png" alt="" width="26" height="26">Zetos</a>
+  <a class="brand" href="./"><img src="icon-64.png" alt="" width="26" height="26">Zetos</a>
   <nav aria-label="Main">
     <a class="hide-sm" href="#features">Features</a>
     <a class="hide-sm" href="#watch">Apple Watch</a>
@@ -33,16 +41,16 @@
   </nav>
 </div></header>
 
-<main>
+<main id="main" tabindex="-1">
 <section class="scene" id="scene" aria-label="From the exercise to your wrist">
   <div class="sticky">
-    <h1 class="lines"><span class="a">Your workout.</span><span class="b">With the right <em>form.</em></span></h1>
+    <h1 class="lines"><span class="a">Your workout.</span> <span class="b">With the right <em>form.</em></span></h1>
     <p class="ex-tag"><span class="kicker">Real example from the app:</span><strong>Dumbbell goblet squat</strong><span class="sub">Three angles of every movement</span></p>
-    <div class="carousel" id="carousel" role="region" aria-roledescription="carousel" aria-label="Three angles of every movement">
+    <div class="carousel" id="carousel" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Three angles of every movement">
       <div class="track">
-        <figure class="card3"><div class="vframe"><video src="assets/view-front.mp4" poster="assets/view-front.png" autoplay muted loop playsinline preload="metadata"></video></div><figcaption>Front</figcaption></figure>
-        <figure class="card3"><div class="vframe"><video src="assets/view-side.mp4" poster="assets/view-side.png" autoplay muted loop playsinline preload="metadata"></video></div><figcaption>Side</figcaption></figure>
-        <figure class="card3"><div class="vframe"><video src="assets/view-top.mp4" poster="assets/view-top.png" autoplay muted loop playsinline preload="metadata"></video></div><figcaption>Top</figcaption></figure>
+        <figure class="card3"><div class="vframe"><video src="assets/view-front.mp4" poster="assets/view-front.png" muted loop playsinline preload="metadata"></video></div><figcaption>Front</figcaption></figure>
+        <figure class="card3"><div class="vframe"><video src="assets/view-side.mp4" poster="assets/view-side.png" muted loop playsinline preload="metadata"></video></div><figcaption>Side</figcaption></figure>
+        <figure class="card3"><div class="vframe"><video src="assets/view-top.mp4" poster="assets/view-top.png" muted loop playsinline preload="metadata"></video></div><figcaption>Top</figcaption></figure>
       </div>
       <button class="nav prev" type="button" aria-label="Previous view">&#8249;</button>
       <button class="nav next" type="button" aria-label="Next view">&#8250;</button>
@@ -50,6 +58,7 @@
     <div class="dots" role="group" aria-label="Three angles of every movement">
       <button type="button">Front</button><button type="button">Side</button><button type="button">Top</button>
     </div>
+    <button class="motion-toggle" id="motion-toggle" type="button" data-pause="Pause animation" data-play="Play animation">Pause animation</button>
     <div class="scroll-hint" aria-hidden="true">Scroll</div>
   </div>
 </section>
@@ -121,14 +130,22 @@
   </div>
 </section>
 
+<section class="block" id="faq">
+  <div class="wrap">
+    <p class="eyebrow">FAQ</p>
+    <h2>Quick answers.</h2>
+    <div class="faq"><div class="faq-item"><h3>Which devices and versions does Zetos support?</h3><p>Zetos runs on iPhone and iPad with iOS or iPadOS 17 or later. Heart-rate monitoring uses an Apple Watch with watchOS 10 or later.</p></div><div class="faq-item"><h3>What language is the app in?</h3><p>The app is in Portuguese (Brazil) for now. This website is available in English and Portuguese.</p></div><div class="faq-item"><h3>Is Zetos free?</h3><p>It is free to try during testing on TestFlight. The current plan is a free base library plus optional one-time-purchase modules; nothing is final yet.</p></div><div class="faq-item"><h3>When will it be released?</h3><p>There is no release date yet. Zetos is in testing on TestFlight. Use the "Notify me at launch" button and you will get a single email when it is available.</p></div><div class="faq-item"><h3>How do I join the beta?</h3><p>Send an email to contato@amaral.pro with the email of your Apple ID, using the "Request beta access" button. You will receive a TestFlight invitation.</p></div><div class="faq-item"><h3>Does Zetos collect my data?</h3><p>No. The developer stores none of your information: no account, no data server, no ads and no tracking. Your profile, history and recordings stay on your device.</p></div><div class="faq-item"><h3>Does it replace a personal trainer or a doctor?</h3><p>No. The exercise content is still being reviewed by a fitness professional, and the app does not replace one. Talk to a professional before starting a new programme.</p></div></div>
+  </div>
+</section>
+
 <section class="block cta" id="get">
   <div class="wrap">
     <p class="eyebrow">Get Zetos</p>
     <h2>In testing on TestFlight.</h2>
     <p class="lead" style="margin-left:auto;margin-right:auto">iPhone, iPad and Apple Watch. The app is in Portuguese for now.</p>
     <div class="row">
-      <!-- Troque pelo link da App Store/TestFlight quando estiver publicado -->
-      <a class="btn soon" href="#get" aria-disabled="true">Coming soon to the App Store</a>
+      <a class="btn primary" href="mailto:contato@amaral.pro?subject=Zetos%20beta%20access&amp;body=Hi%21%20I%20would%20like%20to%20test%20Zetos%20on%20TestFlight.%20My%20Apple%20ID%20email%20%28the%20one%20on%20my%20iPhone%29%20is%3A%20">Request beta access</a>
+      <a class="btn ghost" href="mailto:contato@amaral.pro?subject=Notify%20me%20when%20Zetos%20launches">Notify me at launch</a>
     </div>
     <p class="small" style="margin-top:18px">Zetos keeps your data on your device. <a href="privacy.html">Privacy policy</a></p>
   </div>
